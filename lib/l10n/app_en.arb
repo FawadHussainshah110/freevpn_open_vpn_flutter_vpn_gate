@@ -1,0 +1,14 @@
+{
+  "@@locale": "en",
+  "appTitle": "Free VPN",
+  "tapToConnect": "Tap to Connect",
+  "connecting": "Connecting...",
+  "connected": "Connected",
+  "notProtected": "Not Protected",
+  "selectServer": "Select Server",
+  "autoSelect": "Auto-Select (Lowest Ping)",
+  "disconnectReport": "Disconnect Report",
+  "duration": "Duration",
+  "dataDownloaded": "Data Downloaded",
+  "dataUploaded": "Data Uploaded"
+}

@@ -1,0 +1,14 @@
+{
+  "@@locale": "es",
+  "appTitle": "VPN Gratis",
+  "tapToConnect": "Toca para Conectar",
+  "connecting": "Conectando...",
+  "connected": "Conectado",
+  "notProtected": "No Protegido",
+  "selectServer": "Seleccionar Servidor",
+  "autoSelect": "Selección Automática (Mejor Ping)",
+  "disconnectReport": "Informe de Desconexión",
+  "duration": "Duración",
+  "dataDownloaded": "Datos Descargados",
+  "dataUploaded": "Datos Subidos"
+}
